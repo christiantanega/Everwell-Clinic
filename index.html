@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Everwell Clinic | Request a visit</title>
+  <link rel="stylesheet" href="clinic.css">
+  <script defer src="clinic.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <path id="leaf" d="M-2-2Q-22-2-20-20Q-2-22-2-2"/>
+      <path id="arrow" d="M3 12h17m-7-7 7 7-7 7"/>
+      <g id="branch-leaf">
+        <path d="M0 0C-13-18-5-45 14-60Q22-23 0 0Z"/>
+        <path d="M0 0Q1-24 11-50"/>
+      </g>
+    </defs>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <svg viewBox="-22 -22 44 44" aria-hidden="true">
+          <use href="#leaf"/><use href="#leaf" transform="rotate(90)"/>
+          <use href="#leaf" transform="rotate(180)"/><use href="#leaf" transform="rotate(270)"/>
+        </svg>
+        Everwell Clinic
+      </a>
+      <nav aria-label="Clinic navigation"><a href="#visits">Visit types</a><a href="#guide">How it works</a></nav>
+      <button id="staff">Staff portal <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap hero">
+      <div>
+        <h1>Good care,<br><em>closer to home.</em></h1>
+        <p>Neighborhood primary care for first visits, routine checkups, and follow-ups.</p>
+        <div class="actions">
+          <button class="primary" id="request">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5"/></svg>
+            Request a visit
+          </button>
+          <button id="lookup">Check request status <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+      <figure>
+        <img src="consultation.jpg" alt="A clinician wearing a stethoscope and holding a phone">
+        <svg class="sprig" viewBox="0 0 160 240" aria-hidden="true">
+          <path d="M18 235Q98 165 93 54M44 208Q76 161 131 140M77 152Q80 118 51 82M92 92Q107 67 126 61"/>
+          <use href="#branch-leaf" transform="translate(93 57) rotate(-20) scale(.9)"/>
+          <use href="#branch-leaf" transform="translate(120 65) rotate(27) scale(.77)"/>
+          <use href="#branch-leaf" transform="translate(56 90) rotate(-55)"/>
+          <use href="#branch-leaf" transform="translate(74 132) rotate(-85) scale(1.12)"/>
+          <use href="#branch-leaf" transform="translate(84 133) rotate(41) scale(1.12)"/>
+          <use href="#branch-leaf" transform="translate(120 144) rotate(33) scale(.8)"/>
+          <use href="#branch-leaf" transform="translate(74 174) rotate(74) scale(1.13)"/>
+          <use href="#branch-leaf" transform="translate(49 196) rotate(-49) scale(1.05)"/>
+        </svg>
+      </figure>
+    </section>
+    <section id="visits">
+      <div class="wrap split">
+        <div><h2>What brings<br> you in?</h2><p>Choose a visit type to start your request.</p></div>
+        <div class="visits">
+          <button data-type="Primary care">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 4H5v8a7 7 0 0 0 14 0V4h-3M8 3v3m8-3v3M12 19v2a7 7 0 0 0 14 0v-5"/><circle cx="26" cy="13" r="3"/></svg>
+            <span><strong>Primary care</strong>Everyday concerns and new symptoms.</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+          <button data-type="Preventive visit">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28 5 17C-3 8 9-1 16 8 23-1 35 8 27 17Z M4 16h7l3-5 4 10 3-5h7"/></svg>
+            <span><strong>Preventive visit</strong>Routine checkups and wellness planning.</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+          <button data-type="Follow-up">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 11a12 12 0 1 1 0 10M5 4v8h8m-1 4 3 3 6-6"/></svg>
+            <span><strong>Follow-up</strong>Reconnect about an existing care plan.</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+    <section id="guide" class="wrap split">
+      <h2>How it works</h2>
+      <ol>
+        <li><strong>Choose a visit.</strong> Pick a visit type and preferred weekday.</li>
+        <li><strong>Send your request.</strong> Our staff review your preferred time.</li>
+        <li><strong>Check the decision.</strong> Use your reference to see the status and appointment time.</li>
+      </ol>
+    </section>
+  </main>
+  <footer><div class="wrap">Everwell Clinic <span>Portfolio demonstration · Use fictional details only.</span></div></footer>
+  <dialog id="panel" aria-labelledby="heading">
+    <button id="close" aria-label="Close dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    <div id="content"></div>
+    <p role="alert" id="error"></p>
+  </dialog>
+</body>
+</html>
